@@ -1,16 +1,17 @@
-## 👏 Hi, I'm *your name here*
+## 👏 Hi, I'm Christopher Hill!
 ##  About Me
-_Share some information about yourself, including your class, major, jobs, and extra-curriculars._
+I'm a Software Engineering major that currently works at Advance Auto Parts. I love old japanese wheels and cars.I also play warhammer 40k.
 ## ⚒️ Skills
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![Inventor](https://img.shields.io/badge/Inventor-5300fc?logo=autodesk&logoColor=tan)
+![C++](https://img.shields.io/badge/C++-F07332?logo=ghost&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1100FE?logo=wheel&logoColor=white)
+![Mechanic](https://img.shields.io/badge/Mechanic-6000F?logo=nissan&logoColor=white)
 ## 🎉 Interests
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-FF6F00?logo=openai&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0052CC?logo=protonvpn&logoColor=white)
-![Open Source](https://img.shields.io/badge/Open%20Source-3DA639?logo=opensourceinitiative&logoColor=white)
+![Engineering](https://img.shields.io/badge/Engineering-FF9F00?logo=engineering&logoColor=white)
+![Coding](https://img.shields.io/badge/Coding-5552CC?logo=coding&logoColor=white)
+![Automotive](https://img.shields.io/badge/Automotive-3DA999?logo=automotive&logoColor=white)
 ## 🔗 Links
 [![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/<your-handle>)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/<your-handle>)
 
-_"Your sample quote here!"_
+"So long and thanks for all the fish!" - Every dolphin in Hitchhikers Guide to the Galaxy.
